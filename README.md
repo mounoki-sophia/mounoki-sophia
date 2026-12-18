@@ -4,8 +4,8 @@
 Joyeuse, rigoureuse et curieuse, j'aime voir une idée devenir une application qui fonctionne.
 
 ### Ce que j'utilise
-- **Langages :** Java · JavaScript · SQL · HTML · CSS
-- **Outils :** NetBeans · VS Code · PostgreSQL · Node.js · Express · Three.js
+- **Langages :** Java · JavaScript · SQL · Python · C/C++ · HTML · CSS
+- **Outils :** Node.js · Express · PostgreSQL · Three.js · Git · GitHub · Render · NetBeans · VS Code
 
 ### Mes projets
 | Projet | Description | Technologies |
